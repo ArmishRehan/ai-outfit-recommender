@@ -1,0 +1,6 @@
+to run front end
+cd frontend : npm start
+
+to run backend
+in a seperate terminal
+cd backend: python app.py
